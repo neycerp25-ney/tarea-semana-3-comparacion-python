@@ -10,7 +10,7 @@ No utiliza clases ni crea objetos.
 
 def solicitar_mascota(numero):
     """Solicita por teclado los datos de una mascota y los devuelve."""
-    print(f"\\n--- Registro de la mascota {numero} ---")
+    print(f"\n--- Registro de la mascota {numero} ---")
 
     nombre = input("Ingrese el nombre: ").strip()
     while not nombre:
@@ -37,7 +37,7 @@ def solicitar_mascota(numero):
 
 def mostrar_mascota(nombre, especie, edad):
     """Muestra de forma organizada la información recibida."""
-    print("\\nInformación de la mascota")
+    print("\nInformación de la mascota")
     print("-------------------------")
     print(f"Nombre:  {nombre}")
     print(f"Especie: {especie}")
@@ -55,11 +55,11 @@ def main():
     mascota_1 = solicitar_mascota(1)
     mascota_2 = solicitar_mascota(2)
 
-    print("\\n========== MASCOTAS REGISTRADAS ==========")
+    print("\n========== MASCOTAS REGISTRADAS ==========")
     mostrar_mascota(mascota_1[0], mascota_1[1], mascota_1[2])
     mostrar_mascota(mascota_2[0], mascota_2[1], mascota_2[2])
 
-    print("\\nRegistro finalizado correctamente.")
+    print("\nRegistro finalizado correctamente.")
 
 
 if __name__ == "__main__":
