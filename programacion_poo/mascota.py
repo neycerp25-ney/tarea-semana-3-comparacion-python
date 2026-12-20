@@ -23,7 +23,7 @@ class Mascota:
 
     def mostrar_informacion(self):
         """Presenta los datos de la mascota."""
-        print("\\nInformación de la mascota")
+        print("\nInformación de la mascota")
         print("-------------------------")
         print(f"Nombre:  {self.nombre}")
         print(f"Especie: {self.especie}")
